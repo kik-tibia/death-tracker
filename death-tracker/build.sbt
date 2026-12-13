@@ -1,4 +1,4 @@
-ThisBuild / version := "1.9.2"
+ThisBuild / version := "1.9.3"
 ThisBuild / scalaVersion := "2.13.18"
 
 name := "death-tracker"
